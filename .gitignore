@@ -54,6 +54,9 @@ state
 *.sql
 septabee/
 qalculate/
+qt5ct/
+qt6ct/
+Kvantum/
 
 # hyprland
 env.lua
