@@ -57,6 +57,7 @@ qalculate/
 qt5ct/
 qt6ct/
 Kvantum/
+Claude/
 
 # hyprland
 env.lua
