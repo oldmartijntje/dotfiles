@@ -21,6 +21,7 @@ syncthing.service
 flameshot.ini
 openttd/
 chromium/
+chromium-headless/
 kdeglobals
 kdenliverc
 vlc/
