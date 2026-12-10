@@ -52,6 +52,16 @@ hl.workspace_rule({
 
 hl.window_rule({
     match = {
+        workspace = "1"
+    },
+    float = true,
+    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
+    opacity = 1,
+    border_color = "rgb(FF00BF)"
+})
+
+hl.window_rule({
+    match = {
         workspace = "3"
     },
     float = true,
