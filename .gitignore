@@ -52,6 +52,7 @@ pavucontrol.ini
 database
 state
 *.sql
+Jackbox Games/
 
 # hyprland
 env.lua
