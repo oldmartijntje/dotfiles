@@ -65,7 +65,7 @@ hl.bind("ALT + P", hl.dsp.exec_cmd("~/.config/bash-scripts/rofi_monitor_layout.s
 hl.bind("F8", hl.dsp.pass({
     window = "class:^(com\\.obsproject\\.Studio)$"
 }))
-hl.bind("F6", hl.dsp.exec_cmd("omniclicker --toggle-id F6"))
+hl.bind("F7", hl.dsp.exec_cmd("omniclicker --toggle-id F7"))
 
 hl.bind("ALT + F4",
     hl.dsp.exec_cmd("notify-send 'You when you notice I use Arch Linux: \n(╯°□°)╯︵ ┻━┻'"))

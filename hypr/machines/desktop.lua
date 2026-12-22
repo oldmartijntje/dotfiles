@@ -55,7 +55,7 @@ hl.window_rule({
         workspace = "1"
     },
     float = true,
-    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
+    size = {"(monitor_w*0.7)", "(monitor_h*0.7)"},
     opacity = 1,
     border_color = "rgb(FF00BF)"
 })
@@ -65,7 +65,7 @@ hl.window_rule({
         workspace = "3"
     },
     float = true,
-    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
+    size = {"(monitor_w*0.7)", "(monitor_h*0.7)"},
     opacity = 0.8,
     border_color = "rgb(FF00BF)"
 })
@@ -75,7 +75,7 @@ hl.window_rule({
         workspace = "4"
     },
     float = true,
-    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
+    size = {"(monitor_w*0.7)", "(monitor_h*0.7)"},
     opacity = 0.8,
     border_color = "rgb(FF7700)"
 })
@@ -85,7 +85,7 @@ hl.window_rule({
         workspace = "6"
     },
     float = true,
-    size = {"(monitor_w*0.5)", "(monitor_h*0.5)"},
+    size = {"(monitor_w*0.7)", "(monitor_h*0.7)"},
     opacity = 0.8,
     border_color = "rgb(0077FF)"
 })

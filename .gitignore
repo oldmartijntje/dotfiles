@@ -59,6 +59,9 @@ qt5ct/
 qt6ct/
 Kvantum/
 Claude/
+MQTTX/
+google-chrome-for-testing/
+mineqraftt/
 
 # hyprland
 env.lua
