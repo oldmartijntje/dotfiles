@@ -53,6 +53,7 @@ database
 state
 *.sql
 Jackbox Games/
+aseprite/
 
 # hyprland
 env.lua
