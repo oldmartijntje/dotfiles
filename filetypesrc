@@ -8,4 +8,5 @@ embed-image/png=false
 embed-inode/directory=false
 embed-text/markdown=false
 embed-text/plain=false
+embed-video/matroska=false
 embed-video/mp4=false
