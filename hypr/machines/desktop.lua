@@ -99,14 +99,25 @@ hl.window_rule({
     float = true,
     move = {15, 50}
 })
+
 hl.window_rule({
     match = {
-        title = ".*Spotify.*"
+        class = "spotify"
     },
-    workspace = "4",
-    size = {1500, 900},
+    workspace = "special:magic",
+    size = {1184, 848},
     float = true,
-    move = {10, 50}
+    move = {2, 3}
+})
+
+hl.window_rule({
+    match = {
+        title = "lazygit"
+    },
+    workspace = "special:magic",
+    size = {1191, 778},
+    float = true,
+    move = {722, 296}
 })
 
 hl.window_rule({
