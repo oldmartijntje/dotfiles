@@ -49,7 +49,7 @@ hl.bind(mods.mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mods.mainMod .. " + period", hl.dsp.exec_cmd("code"))
 hl.bind(mods.mainMod .. " + SHIFT + period", hl.dsp.exec_cmd("code ~/.config/"))
 
-hl.bind(mods.mainMod .. " + D", hl.dsp.exec_cmd(mods.terminal .. " --title lazydocker sudo lazydocker"))
+hl.bind(mods.mainMod .. " + D", hl.dsp.exec_cmd(mods.terminal .. " --title lazydocker lazydocker"))
 hl.bind(mods.mainMod .. " + G", hl.dsp.exec_cmd(mods.terminal .. " --title lazygit lazygit"))
 hl.bind(mods.mainMod .. " + O", hl.dsp.exec_cmd("flatpak run md.obsidian.Obsidian"))
 hl.bind(mods.mainMod .. " + Z", hl.dsp.exec_cmd("flatpak run app.zen_browser.zen"))
